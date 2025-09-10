@@ -1,0 +1,9 @@
+services:
+  rigourous-anomaly-detector:
+    container_name: rigourous-anomaly-detector
+    build:
+      context: .
+      network: host
+    restart: unless-stopped
+    env_file:
+      - .env
